@@ -69,3 +69,4 @@ With cutoff fully open and resonance low, the filter passes signal nearly clean,
 Arturia and Filter Mini are trademarks of Arturia. This page is an independent guide and is not affiliated with or endorsed by Arturia. Feature behavior may differ between plugin versions.
 
 <!-- m:df1526300e -->
+
